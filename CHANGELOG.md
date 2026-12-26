@@ -4,6 +4,10 @@ This project follows Keep a Changelog-style sections: Added, Changed, Fixed, and
 
 ## Unreleased
 
+## [0.2.2-alpha.1] - 2026-12-26
+
+- Update vulnerable development dependencies and move packaging to @vscode/vsce 4.
+
 ## [0.2.1] - 2026-10-24
 
 - Update the reviewed dependencies and retain the recorded security compatibility fixes.
